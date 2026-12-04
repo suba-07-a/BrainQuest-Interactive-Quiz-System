@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainQuest - Interactive Quiz System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🧠 BrainQuest</h1>
+    <button id="themeBtn" type="button">🌙 Dark</button>
+  </header>
+
+  <main>
+    <!-- Home screen -->
+    <section id="homeScreen" class="card">
+      <h2>Choose a Topic</h2>
+      <label for="playerName">Your name</label>
+      <input id="playerName" type="text" maxlength="20" placeholder="Enter your name">
+      <div id="topicList" class="topics"></div>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quizScreen" class="card hidden">
+      <div class="row">
+        <span id="topicName"></span>
+        <span id="timer"></span>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <p id="counter"></p>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="feedback" aria-live="polite"></p>
+      <div class="row">
+        <button id="quitBtn" type="button" class="secondary">Quit</button>
+        <button id="nextBtn" type="button" disabled>Next ➜</button>
+      </div>
+    </section>
+
+    <!-- Result screen -->
+    <section id="resultScreen" class="card hidden">
+      <h2 id="resultTitle"></h2>
+      <p id="score"></p>
+      <p id="summary"></p>
+      <div class="row">
+        <button id="retryBtn" type="button">Retry</button>
+        <button id="homeBtn" type="button" class="secondary">Home</button>
+      </div>
+      <h3>Answer Review</h3>
+      <div id="review"></div>
+    </section>
+  </main>
+
+  <footer>BrainQuest · Front End Technology Project</footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
